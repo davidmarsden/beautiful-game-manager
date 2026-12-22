@@ -45,6 +45,8 @@ Manager Lab has already identified working read-only collection surfaces for:
 
 The stable identity graph is particularly important: `setupID` for the world, world/global club identifiers, persistent manager/customer IDs, `playerDataId` across player surfaces, and fixture IDs into reports/replays.
 
+Changes Soccer Manager announces after this map was written are recorded in the [Soccer Manager change log](soccer-manager-changelog.md).
+
 This means TBG 2 does not need to begin with an empty fictional world. A Top 100 import can potentially reconstruct a recognisable football world from stable identities and preserved history.
 
 ### 1.2 Alpha 1 — proof and failure evidence
